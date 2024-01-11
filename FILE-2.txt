@@ -1,0 +1,68 @@
+package booking;
+
+import java.util.Scanner;
+
+public class Movie {
+private String name;
+private String tname;
+private int tickets;
+private int cost;
+
+Movie(){
+	Scanner sc=new Scanner(System.in);
+	System.out.println("Enter Movie Name : ");
+	this.name=sc.nextLine();
+	System.out.println("Enter Theaters Name : ");
+	this.tname=sc.nextLine();
+	System.out.println("Enter Number of Tickets : ");
+	this.tickets=sc.nextInt();
+	System.out.println("Enter the cost per tickets : ");
+	this.cost=sc.nextInt();
+}
+void setName(String name)
+{
+	this.name=name;
+}
+String getName()
+{
+	return name;
+}
+void settname(String tname)
+{
+	this.tname=tname;
+}
+String gettname()
+{
+	return tname;
+}
+void settickets(int tickets)
+{
+	this.tickets=tickets;
+}
+int gettickets()
+{
+	return tickets;
+}
+void setcost(int cost)
+{
+	this.cost=cost;
+}
+int getcost()
+{
+	return cost;
+}
+void storeAllDetails(String name,String brand,int memory,int camera,double price)
+{
+	this.name=name;
+	this.tname=tname;
+	this.tickets=tickets;
+	this.cost=cost;
+}
+void viewAllDetails()
+{
+	System.out.println("Name : "+name);
+	System.out.println("Theater Name : "+tname);
+	System.out.println("Nunber of tickets : "+tickets);
+	System.out.println("Cost of the  tickets : "+cost);
+}
+}
